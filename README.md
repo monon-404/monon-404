@@ -6,51 +6,71 @@
   <img src="./dark.svg" alt="Muntassir Monon — Computer Science student at AIUB, focused on Java, databases and web fundamentals" width="100%">
 </picture>
 
-[**Portfolio**](https://monon-404.github.io/Muntassir-Monon/) · [**GitHub**](https://github.com/monon-404) · [**Email**](mailto:muntassirmonon47@gmail.com)
+<br>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://monon-404.github.io/Muntassir-Monon/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muntassirmonon47@gmail.com)
 
 </div>
 
-## Hi, I'm Muntassir 👋
+<br>
 
-I'm a Computer Science & Engineering student at **American International University-Bangladesh (AIUB)**, based in Dhaka. I'm building a foundation in Java, object-oriented programming, databases and web development through coursework and personal projects.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Focus
+### 👨‍💻 Profile
 
-- **Java & OOP:** desktop applications with Java Swing, classes and collections
-- **Databases:** MySQL and SQL Server
-- **Web fundamentals:** HTML, CSS, JavaScript
+🎓 B.Sc. in **Computer Science & Engineering**, AIUB<br>
+📍 Dhaka, Bangladesh<br>
+☕ Learning **Java** & object-oriented programming<br>
+🗄️ Working with **MySQL** & **SQL Server**<br>
+🌐 Building with **HTML, CSS & JavaScript**
 
-## Tech Stack
+</td>
+<td width="50%" valign="top">
 
-| Area | Tools |
-|---|---|
-| Languages | Java, Python, JavaScript |
-| Web | HTML, CSS, GitHub |
-| Database | MySQL, SQL Server |
-| Tools | Microsoft Office (Word, Excel, PowerPoint) |
+### 📜 Certificates
 
-## Featured Projects
+🛡️ Introduction to Cybersecurity · *Cisco*<br>
+💻 IT Essentials · *Cisco*<br>
+🤖 AI for Beginners · *HP LIFE*<br>
+✉️ Business Email · *HP LIFE*
 
-| Project | Description |
-|---|---|
-| [Bike-Shop-Management](https://github.com/monon-404/Bike-Shop-Management) | Java Swing desktop app: bike catalog, shopping cart, admin panel, receipts saved to file |
-| [Portfolio](https://github.com/monon-404/Portfolio) | Personal portfolio website in HTML and CSS ([live](https://monon-404.github.io/Muntassir-Monon/)) |
+</td>
+</tr>
+</table>
 
-## Certificates
+### 🧰 Tech Stack
 
-- Introduction to Cybersecurity, Cisco Networking Academy (Nov 2025)
-- IT Essentials, Cisco Networking Academy via AIUB (Oct 2025)
-- AI for Beginners, HP LIFE (Jan 2026)
-- Business Email, HP LIFE (Feb 2025)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Education
+### 🚀 Projects
 
-- **B.Sc. in Computer Science & Engineering**, AIUB
-- **HSC (Science)**, Sabujbagh Government College, 2024, GPA 5.00
-- **SSC (Science)**, Sabujbagh Government High School, 2022, GPA 5.00
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Connect
+**[Bike-Shop-Management](https://github.com/monon-404/Bike-Shop-Management)**<br>
+Java Swing desktop app with a bike catalog, shopping cart, admin panel and receipts saved to file.<br><br>
+`Java` `Swing` `OOP`
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-monon--404.github.io-2563EB)](https://monon-404.github.io/Muntassir-Monon/)
-[![GitHub](https://img.shields.io/badge/GitHub-monon--404-181717?logo=github)](https://github.com/monon-404)
-[![Email](https://img.shields.io/badge/Email-muntassirmonon47%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:muntassirmonon47@gmail.com)
+</td>
+<td width="50%" valign="top">
+
+**[Portfolio](https://github.com/monon-404/Portfolio)**<br>
+Personal portfolio website presenting my education, skills and activities. [Live site](https://monon-404.github.io/Muntassir-Monon/)<br><br>
+`HTML` `CSS`
+
+</td>
+</tr>
+</table>
